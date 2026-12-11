@@ -1,5 +1,8 @@
 Worksheet
-What is it? -Java program that asks user for a min number and max number and then creates a separate Worksheet.txt file that has simple addition/subtraction problems and answers
+
+What is it? -Java program that asks user for a min number and max number and then creates a separate Worksheet.txt file that has simple addition/subtraction problems and answers using those numbers
+
+
 How to run it: Download the Worksheet.java from the releases page Go to terminal and run game using command: 
 javac Worksheet.java 
 java Worksheet
