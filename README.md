@@ -18,6 +18,6 @@ Key Features: outputs a fully formatted worksheet to practice basic arithmetic (
 
 -How to use File IO in java -try-catch block
 
-##What I struggled with: 
+## What I struggled with: 
 
 -there were some bugs in the formatting of the worksheet, it was kind of hard to format it perfectly.
